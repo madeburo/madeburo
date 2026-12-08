@@ -1,6 +1,4 @@
 
-CTO, AI Systems Engineer building OSS, AI products and independent software projects.
-
 ---
 
 
