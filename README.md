@@ -1,4 +1,3 @@
-[![Visits](https://hits.sh/github.com/madeburo.svg?label=visits&color=007ec6&labelColor=e9e9e9)](https://hits.sh/github.com/madeburo/)
 
 CTO, AI Systems Engineer building OSS, AI products and independent software projects.
 
