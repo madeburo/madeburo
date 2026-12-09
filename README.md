@@ -3,8 +3,8 @@
 
 | Project | Description |
 |---|---|
-| <img src="https://recern.net/favicon.ico" width="18"/> [**Recern**](https://recern.net) | Vector DB and Workspace for PostgreSQL and Redis, with MongoDB and ClickHouse |
-| <img src="https://openmodels.run/favicon.ico" width="18"/> [**OpenModels**](https://www.openmodels.run) | Open Registry for AI Infrastructure, compare providers, MCP servers and agent skills |
+| <img src="https://openmodels.run/favicon.ico" width="18"/> [**OpenModels**](https://www.openmodels.run) | OpenModels is a registry for AI models and providers. MCP Servers, Radar and Insights |
+| <img src="https://recern.net/favicon.ico" width="18"/> [**Recern**](https://recern.net) | Vector DB and Workspace for PostgreSQL, Redis, MongoDB, ClickHouse, Cassandra, OpenSearch, Qdrant and more |
 | <img src="https://usagenow.com/favicon.ico" width="18"/> [**UsageNow**](https://usagenow.com) | macOS app for AI coding usage, limits and resets for Codex, Claude, Gemini, OpenCode and more |
 | <img src="https://www.brewwery.com/favicon.ico" width="18"/> [**Brewwery**](https://www.brewwery.com) | Native macOS app for Homebrew: services, updates, diagnostics and Brewfiles |
 
